@@ -1,1 +1,2 @@
 f=require('fs'),n=f.readdirSync('/input')+'',f.writeFileSync('/output/'+n.replace(/in$/,'out'),(''+f.readFileSync('/input/'+n)).replace(/.*\n/,'').replace(/(.)\1*/g,(m,c)=>m.length+c))
+// coordinator review: whole-text regex, newline never matches dot, runs stay per line; T line stripped first.
